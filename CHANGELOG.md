@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- (None)
+
 ## 0.1.1
 
 - (None)
