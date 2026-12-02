@@ -1,6 +1,6 @@
 {
 	"name": "cirrahn-foundry-utils",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "Shared development and release tooling for Foundry VTT modules.",
 	"author": "cirrahn",
 	"type": "module",
