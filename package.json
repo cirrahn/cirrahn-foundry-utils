@@ -1,0 +1,58 @@
+{
+	"name": "cirrahn-foundry-utils",
+	"version": "0.1.0",
+	"description": "Shared development and release tooling for Foundry VTT modules.",
+	"author": "cirrahn",
+	"type": "module",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/cirrahn/cirrahn-foundry-utils.git"
+	},
+	"engines": {
+		"node": ">=24"
+	},
+	"publishConfig": {
+		"access": "public",
+		"registry": "https://registry.npmjs.org/"
+	},
+	"exports": {
+		"./rollup": "./src/rollup.js",
+		"./eslint": "./eslint.config.mjs",
+		"./jest": "./src/jest.config.js",
+		"./stylelint": "./src/stylelint.config.js",
+		"./changelog": "./src/changelog.js",
+		"./workflows": "./src/workflows.js"
+	},
+	"bin": {
+		"cirrahn-foundry-utils": "./bin/cli.js"
+	},
+	"files": [
+		"bin/",
+		"src/",
+		"eslint.config.mjs",
+		"CHANGELOG.md"
+	],
+	"scripts": {
+		"test": "npm run test:js",
+		"test:js": "eslint",
+		"lint": "npm run test:js -- --fix",
+		"preversion": "npm t"
+	},
+	"dependencies": {
+		"@eslint/js": "^10.0.1",
+		"@stylistic/eslint-plugin": "^6.0.1",
+		"commander": "^15.1.0",
+		"globals": "^17.15.0",
+		"rollup-plugin-copy": "^3.5.0",
+		"rollup-plugin-watch": "^1.0.5"
+	},
+	"peerDependencies": {
+		"eslint": "^10.16.0",
+		"rollup": "^4.69.3"
+	},
+	"devDependencies": {
+		"eslint": "^10.16.0",
+		"rollup": "^4.69.3"
+	}
+}
